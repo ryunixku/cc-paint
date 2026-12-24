@@ -1,0 +1,22 @@
+{"window": [1300, 820]}
+{"press": "action.new", "wait": 0.6}
+{"press": "paper.pixel"}
+{"press": "sheet.ok", "wait": 0.7}
+{"expect": {"page": [64, 64], "tool": "pencil", "documents": 1}}
+{"stroke": [[10, 10], [30, 30], [50, 10]]}
+{"menu": "resizePicture:", "wait": 0.6}
+{"press": "resize.200"}
+{"press": "sheet.ok", "wait": 0.6}
+{"expect": {"page": [128, 128], "undo": 2}}
+{"menu": "undoEdit:"}
+{"expect": {"page": [64, 64], "undo": 1}}
+{"comment": "a message with nothing but OK closes with Return and with Escape"}
+{"menu": "cropPicture:", "wait": 0.6}
+{"expect": {"dialog": true}}
+{"key": "return", "wait": 0.6}
+{"expect": {"dialog": false}}
+{"menu": "cropPicture:", "wait": 0.6}
+{"expect": {"dialog": true}}
+{"key": "esc", "wait": 0.6}
+{"expect": {"dialog": false, "tool": "select"}}
+{"menu": "saveDocument:", "wait": 1.5}

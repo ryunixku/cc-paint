@@ -1,0 +1,84 @@
+{"comment": "Typing goes on in the text box, whatever was clicked in between."}
+{"window": [1300, 820]}
+{"press": "tool.text"}
+{"size": 100}
+{"click": [300, 300]}
+{"type": "Ho"}
+{"expect": {"typed": "Ho", "undo": 0, "edited": true}}
+{"say": "moved by its edge"}
+{"stroke": [[340, 230], [440, 330], [540, 430]]}
+{"type": "la"}
+{"expect": {"typed": "Hola", "tool": "text"}}
+{"say": "made wider at the left"}
+{"stroke": [[487, 500], [440, 500], [387, 500]]}
+{"type": " be"}
+{"expect": {"typed": "Hola be", "tool": "text"}}
+{"say": "another color, bold, bigger, zoomed"}
+{"color": "#14A44A"}
+{"type": "e"}
+{"key": "b", "mods": ["cmd"]}
+{"type": "e"}
+{"size": 120}
+{"type": "e"}
+{"menu": "zoomInPage:"}
+{"type": "e"}
+{"menu": "fitPageInWindow:"}
+{"type": "!"}
+{"expect": {"typed": "Hola beeeee!", "tool": "text", "undo": 0}}
+{"say": "a click outside sets it down"}
+{"click": [1700, 1000]}
+{"expect": {"typed": "none", "undo": 1}}
+{"say": "taken back completely, closed, and redone"}
+{"press": "action.undo"}
+{"expect": {"undo": 0}}
+{"size": 200}
+{"color": "#E8202A"}
+{"click": [300, 400]}
+{"type": "III"}
+{"key": "z", "mods": ["cmd"]}
+{"expect": {"typed": ""}}
+{"press": "tool.brush"}
+{"expect": {"typed": "none", "undo": 0, "edited": false}}
+{"press": "action.redo"}
+{"expect": {"undo": 1, "edited": true}}
+{"say": "deleted by accident, closed, and undone"}
+{"press": "tool.text"}
+{"click": [1200, 400]}
+{"type": "III"}
+{"key": "a", "mods": ["cmd"]}
+{"key": "delete"}
+{"expect": {"typed": ""}}
+{"press": "tool.brush"}
+{"expect": {"undo": 3}}
+{"press": "action.undo"}
+{"expect": {"undo": 2}}
+{"shot": "text-back"}
+{"comment": "every letter erased with Backspace, brought back, and typing goes on behind it"}
+{"press": "tool.text"}
+{"click": [300, 300]}
+{"type": "Hola"}
+{"key": "delete"}
+{"key": "delete"}
+{"key": "delete"}
+{"key": "delete"}
+{"expect": {"typed": ""}}
+{"key": "z", "mods": ["cmd"], "wait": 0.05}
+{"expect": {"typed": "Hola"}}
+{"type": "s"}
+{"expect": {"typed": "Holas"}}
+{"key": "z", "mods": ["cmd"], "wait": 0.05}
+{"key": "Z", "mods": ["cmd", "shift"], "wait": 0.05}
+{"expect": {"typed": "Holas"}}
+{"key": "esc"}
+{"expect": {"typed": "none"}}
+{"comment": "typing goes on although the colour mixer is still open"}
+{"click": [300, 700]}
+{"type": "Hola"}
+{"press": "color.more"}
+{"wait": 0.4}
+{"type": " tú"}
+{"wait": 0.4}
+{"type": " y"}
+{"expect": {"typed": "Hola tú y"}}
+{"key": "esc"}
+{"expect": {"typed": "none"}}

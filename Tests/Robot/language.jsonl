@@ -1,0 +1,14 @@
+{"expect": {"title": "My drawing"}}
+{"press": "tool.brush"}
+{"stroke": [[200, 200], [500, 500], [900, 200]]}
+{"language": "es"}
+{"expect": {"title": "Mi dibujo", "undo": 1}}
+{"stroke": [[900, 200], [1200, 500], [1500, 200]]}
+{"expect": {"undo": 2}}
+{"press": "tool.shapes"}
+{"stroke": [[900, 500], [1000, 600], [1200, 800]]}
+{"language": "en"}
+{"expect": {"title": "My drawing", "undo": 3, "selection": false}}
+{"press": "tool.text"}
+{"language": "auto"}
+{"expect": {"title": "My drawing"}}

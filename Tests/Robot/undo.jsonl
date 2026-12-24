@@ -1,0 +1,53 @@
+{"comment": "Undo and Redo on things that are still being placed or typed. Nothing may get lost."}
+{"window": [1300, 820]}
+{"say": "a photo dropped on the page"}
+{"drop": "docs/rio.png", "at": [960, 540]}
+{"expect": {"selection": true, "undo": 0, "edited": true, "pixels": [[1010, 505, "#FFF4CC", 8]]}}
+{"stroke": [[1010, 505], [900, 505], [810, 505]]}
+{"expect": {"selection": true, "pixels": [[810, 505, "#FFF4CC", 8]]}}
+{"press": "action.undo"}
+{"expect": {"selection": true, "pixels": [[1010, 505, "#FFF4CC", 8]]}}
+{"press": "action.undo"}
+{"expect": {"selection": false, "undo": 0, "edited": false, "pixels": [[1010, 505, "#FFFFFF"]]}}
+{"comment": "Redo returns the photo where it was in the end, 200 to the left of where it was dropped."}
+{"press": "action.redo"}
+{"expect": {"selection": false, "undo": 1, "edited": true, "pixels": [[810, 505, "#FFF4CC", 8], [1010, 505, "#F59579", 8]]}}
+{"say": "clear page while a second photo is being placed"}
+{"drop": "docs/rio.png", "at": [960, 900]}
+{"expect": {"selection": true, "pixels": [[1010, 865, "#FFF4CC", 8]]}}
+{"menu": "clearPicture:"}
+{"expect": {"selection": false, "pixels": [[1010, 865, "#FFFFFF"]]}}
+{"press": "action.undo"}
+{"expect": {"undo": 2, "pixels": [[1010, 865, "#FFF4CC", 8]]}}
+{"say": "delete key"}
+{"drop": "docs/rio.png", "at": [960, 540]}
+{"key": "delete"}
+{"expect": {"selection": false, "undo": 4, "pixels": [[1010, 865, "#FFF4CC", 8]]}}
+{"key": "z", "mods": ["cmd"]}
+{"expect": {"undo": 3, "pixels": [[1010, 505, "#FFF4CC", 8]]}}
+{"menu": "clearPicture:"}
+{"say": "text"}
+{"press": "tool.text"}
+{"color": "#E8202A"}
+{"size": 300}
+{"click": [300, 400]}
+{"type": "III"}
+{"expect": {"undo": 4, "edited": true}}
+{"press": "action.undo"}
+{"press": "action.undo"}
+{"expect": {"undo": 4}}
+{"press": "action.redo"}
+{"expect": {"undo": 5}}
+{"press": "action.undo"}
+{"expect": {"undo": 4}}
+{"say": "an empty text box costs nothing"}
+{"click": [300, 400]}
+{"press": "action.undo"}
+{"expect": {"undo": 4}}
+{"say": "a second button does not end a stroke, and Control paints with color 2"}
+{"press": "tool.brush"}
+{"press": "brush.paint"}
+{"size": 40}
+{"color": "#1C98EE", "right": true}
+{"stroke": [[200, 700], [700, 700], [1200, 700]], "mods": ["ctrl"]}
+{"expect": {"undo": 5, "pixels": [[700, 700, "#1C98EE"]]}}

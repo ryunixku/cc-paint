@@ -1,0 +1,3 @@
+import GarabatoKit
+
+GarabatoApp.run()

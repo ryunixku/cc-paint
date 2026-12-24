@@ -1,0 +1,10 @@
+{"window": [1300, 820]}
+{"press": "tool.shapes"}
+{"stroke": [[400, 300], [600, 500], [900, 700]]}
+{"expect": {"edited": true, "undo": 0, "selection": true}}
+{"menu": "performClose:", "wait": 1.2}
+{"answer": 1}
+{"expect": {"documents": 1, "edited": true}}
+{"quit": true}
+{"answer": 2, "wait": 2}
+{"say": "still running after Don't Save"}

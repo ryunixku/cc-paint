@@ -1,0 +1,34 @@
+{"press": "tool.shapes"}
+{"press": "shape.polygon"}
+{"press": "paint.filled"}
+{"color": "#E8202A"}
+{"click": [200, 200]}
+{"click": [600, 300]}
+{"click": [300, 600]}
+{"expect": {"undo": 0, "selection": false}}
+{"key": "return"}
+{"expect": {"selection": true}}
+{"key": "return"}
+{"expect": {"undo": 1, "selection": false, "pixels": [[360, 360, "#E8202A"], [560, 560, "#FFFFFF"]]}}
+{"comment": "closed by clicking the first corner again"}
+{"click": [1000, 200]}
+{"click": [1400, 300]}
+{"click": [1100, 600]}
+{"click": [1002, 203]}
+{"expect": {"selection": true}}
+{"click": [1700, 900]}
+{"expect": {"undo": 2, "selection": false, "pixels": [[1160, 360, "#E8202A"], [1700, 900, "#FFFFFF"]]}}
+{"comment": "closed by a double click"}
+{"click": [200, 700]}
+{"click": [600, 800]}
+{"click": [300, 1000], "count": 2}
+{"expect": {"selection": true}}
+{"press": "tool.brush"}
+{"expect": {"undo": 3, "pixels": [[350, 840, "#E8202A"]]}}
+{"comment": "switching tools keeps a half placed polygon"}
+{"press": "tool.shapes"}
+{"click": [1000, 700]}
+{"click": [1400, 800]}
+{"click": [1100, 1000]}
+{"press": "tool.fill"}
+{"expect": {"undo": 4, "pixels": [[1150, 840, "#E8202A"]]}}

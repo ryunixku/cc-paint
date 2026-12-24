@@ -1,0 +1,24 @@
+{"window": [1300, 820]}
+{"expect": {"lost": 0}}
+{"stroke": [[300, 300], [700, 600], [1100, 300]]}
+{"language": "es"}
+{"menu": "newDocument:", "wait": 0.6}
+{"press": "sheet.ok", "wait": 0.8}
+{"expect": {"documents": 2}}
+{"color": "E8202A"}
+{"stroke": [[300, 700], [700, 400], [1100, 700]]}
+{"menu": "performClose:", "wait": 0.8}
+{"answer": 2, "wait": 0.8}
+{"expect": {"documents": 1, "lost": 1}}
+{"choose": "menu.lost", "item": 0, "wait": 0.8}
+{"expect": {"documents": 2, "lost": 0, "edited": true, "format": "none", "pixels": [[300, 700, "#E8202A"]]}}
+{"menu": "performClose:", "wait": 0.8}
+{"answer": 2, "wait": 0.8}
+{"expect": {"documents": 1, "lost": 1}}
+{"comment": "Escape means no, also when the button is called Cancelar"}
+{"choose": "menu.lost", "item": 2, "wait": 0.8}
+{"key": "esc", "wait": 0.4}
+{"expect": {"dialog": false, "lost": 1}}
+{"choose": "menu.lost", "item": 2, "wait": 0.8}
+{"answer": 1, "wait": 0.4}
+{"expect": {"lost": 0}}
