@@ -10,7 +10,7 @@ A drawing app for kids and teenagers on the Mac. It takes the idea of Windows Pa
 
 ## Install it on another Mac
 
-You need one file: `dist/Garabato.dmg` (3 MB). In a fresh copy of this repository, `scripts/build.sh` makes it. It works on macOS 12 Monterey or later, on Apple silicon and Intel Macs.
+You need one file: `Garabato.dmg` (3 MB) from the [latest release](https://github.com/ryunixku/cc-paint/releases/latest). It works on macOS 12 Monterey or later, on Apple silicon and Intel Macs. To make it yourself from the source code, run `scripts/build.sh`.
 
 1. Copy `Garabato.dmg` to the other Mac. **A USB stick is easiest**, because then macOS normally asks nothing.
 2. Open it and drag **Garabato** onto **Applications**.
@@ -82,7 +82,7 @@ Garabato es una app de dibujo para niños y adolescentes en la Mac. Toma la idea
 
 ## Instalarlo en otra Mac
 
-Solo necesitas un archivo: `dist/Garabato.dmg` (3 MB). En una copia nueva de este repositorio lo crea `scripts/build.sh`. Funciona con macOS 12 Monterey o posterior, en Macs con chip de Apple o Intel.
+Solo necesitas un archivo: `Garabato.dmg` (3 MB), de la [última versión](https://github.com/ryunixku/cc-paint/releases/latest). Funciona con macOS 12 Monterey o posterior, en Macs con chip de Apple o Intel. Para crearlo tú a partir del código, ejecuta `scripts/build.sh`.
 
 1. Copia `Garabato.dmg` a la otra Mac. **Lo más fácil es una memoria USB**, porque así macOS normalmente no pregunta nada.
 2. Ábrelo y arrastra **Garabato** a **Applications** (Aplicaciones).
